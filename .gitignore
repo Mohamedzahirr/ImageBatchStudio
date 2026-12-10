@@ -1,0 +1,20 @@
+# Ignore everything by default
+/*
+
+# Project files
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/ImageBatchStudio.iss
+
+# Application source
+!/app/
+/app/*
+!/app/main.py
+!/app/chatgpt_engine.py
+!/app/batch_parser.py
+
+# Application icon
+!/assets/
+/assets/*
+!/assets/ImageBatchStudio.ico
