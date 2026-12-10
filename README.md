@@ -1,5 +1,7 @@
 ﻿# Image Batch Studio
 
+**English | [الدارجة المغربية](README_DARIJA.md)**
+
 Windows desktop application for automated batch image generation
 through the ChatGPT web interface.
 
@@ -51,4 +53,5 @@ are excluded from the Git repository.
 - Automated video generation
 - Video batch queue
 - Improved error recovery
+
 
